@@ -1,0 +1,8 @@
+scenario,kg_co2e
+Base case (regular steel and EU-27 grid),2.11
+Electricity -50%,1.64
+Electricity +50%,2.58
+Indian grid,2.75
+Real stainless steel,3.04
+Stainless steel and Indian grid,3.68
+Stainless steel with low scrap,4.76

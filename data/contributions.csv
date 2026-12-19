@@ -1,0 +1,5 @@
+process_in_openlca,what_it_represents,kg_co2e,share_of_total
+"Steel hot rolled coil (ILCD), production mix, at plant, blast furnace route",Steel body (regular steel as a stand-in for stainless),1.131,54%
+"Electricity grid mix 1kV-60kV, consumption mix, at consumer","Electricity for forming, welding and the vacuum (about 2 kWh)",0.940,45%
+"Polypropylene granulate (PP), production mix, at plant",Plastic cap (19 g),0.038,2%
+Total (IPCC 2021 ISO 14067),,2.109,100%
